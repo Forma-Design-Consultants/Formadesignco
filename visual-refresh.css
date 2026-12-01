@@ -26,3 +26,46 @@
 @media(max-width:900px){.nav-wrap{min-height:78px}.brand-logo{width:74px;height:70px}.site-nav{top:78px}.concept-ribbon{grid-template-columns:1fr}.concept-ribbon a{min-height:390px}}
 @media(max-width:600px){.hero{min-height:calc(100svh - 78px)}.hero-index{left:20px;right:20px}.hero-index span:last-child{display:none}}
 @media(prefers-reduced-motion:reduce){.hero-video{animation:none}}
+
+:root {
+  --forma-clay: #98462e;
+  --forma-clay-dark: #783421;
+  --forma-olive: #343e32;
+  --forma-warm-white: #fbf6ee;
+  --forma-blush: #f3e4d8;
+}
+
+.site-nav .nav-cta,
+.button:not(.light):not(.ghost) {
+  background: var(--forma-clay);
+  border-color: var(--forma-clay);
+  color: #fff;
+}
+
+.site-nav .nav-cta:hover,
+.button:not(.light):not(.ghost):hover {
+  background: var(--forma-clay-dark);
+  border-color: var(--forma-clay-dark);
+  color: #fff;
+  opacity: 1;
+}
+
+.hero-media { filter: saturate(.85) contrast(1.05); }
+.hero .eyebrow, .page-hero .eyebrow { color: #ffdac5; }
+.trust-strip { background: var(--forma-warm-white); }
+.plan-collection { background: var(--forma-blush); }
+.plan-collection .eyebrow, .split-copy .eyebrow { color: var(--forma-clay-dark); }
+.plan-collection .media-card { border-bottom: 3px solid var(--forma-clay); }
+.media-card img, .split-media { filter: none; }
+.section.dark { background: var(--forma-olive); }
+.cta-panel { background: var(--forma-blush); }
+
+.media-card .floor-plan-crop {
+  object-fit: contain;
+  padding: 12px;
+  background: #fff;
+}
+
+@media (max-width: 600px) {
+  .hero-index span:only-child { display: inline; }
+}
