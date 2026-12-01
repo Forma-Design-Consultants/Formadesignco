@@ -59,3 +59,9 @@
 .media-card img, .split-media { filter: none; }
 .section.dark { background: var(--forma-olive); }
 .cta-panel { background: var(--forma-blush); }
+
+.media-card .floor-plan-crop {
+  object-fit: contain;
+  padding: 12px;
+  background: #fff;
+}
